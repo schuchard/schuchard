@@ -13,12 +13,4 @@ Engineering leader and hands-on software builder. I build developer tooling, web
 | [taap](https://github.com/schuchard/taap) | Lightweight, zero-dependency TypeScript type predicates and assertions. | [![npm downloads](https://img.shields.io/npm/dm/taap?label=downloads%2Fmonth)](https://www.npmjs.com/package/taap) |
 | [schematic-starter](https://github.com/schuchard/schematic-starter) | A starter for creating, testing and publishing Angular schematics. | [![GitHub stars](https://img.shields.io/github/stars/schuchard/schematic-starter?label=stars)](https://github.com/schuchard/schematic-starter) |
 
-*Download badges update automatically. GitHub dependent repository counts are a snapshot from December 29, 2026; downloads are package requests, not unique users.*
-
-## Currently exploring
-
-- AI-assisted engineering workflows and agentic development.
-- Building small products and exploring new approaches to software and game development.
-- Improving developer experience, maintainability, and delivery practices.
-
 More about my work, talks, and side projects at [kevinschuchard.com](https://kevinschuchard.com).
